@@ -2,7 +2,7 @@ Documentation for the GraphQL API can be found here.
 
 The names on the sidebar have the following schema:
 
-[__ToplevelObject__.]__InterestedObject__
+[__ToplevelObject__.]__InterestedObject__ [__InterestedObject__ ...]
 
 For example say we make a request and get the following response:
 
