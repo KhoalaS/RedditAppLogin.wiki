@@ -1,0 +1,1 @@
+Documentation for the internal Reddit GraphQL API
