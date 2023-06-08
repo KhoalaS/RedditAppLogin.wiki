@@ -1,5 +1,3 @@
-Documentation for the internal Reddit GraphQL API.
-
 ## Request
 Required:
 - advancedConfiguration
@@ -63,7 +61,7 @@ Required:
                     "dist": 1,
                     "edges": [
                         {
-                            "node": NODE_OBJECT
+                            "node": POST_OBJECT
                         }
                     ]
                 }
@@ -71,7 +69,7 @@ Required:
         }
     }
 
-## NODE_OBJECT
+## POST_OBJECT
 
     {
         "__typename": "SubredditPost",
