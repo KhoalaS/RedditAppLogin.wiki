@@ -28,4 +28,4 @@ The parent Object __redditor__ will not be included in the name of the "Endpoint
 
 If the data is only nested two times, we will skip the __ToplevelObject__ entirely. Example [trophies](https://github.com/KhoalaS/RedditAppLogin/wiki/trophies) Endpoint.
 
-We sometimes need to give Endpoints more context because they are similar to others yet distinct. Example (postFeed.home)[https://github.com/KhoalaS/RedditAppLogin/wiki/postFeed.home] Endpoint, the .home indicates that this Endpoint will respond with the Homefeed. 
+We sometimes need to give Endpoints more context because they are similar to others yet distinct. Example [postFeed.home](https://github.com/KhoalaS/RedditAppLogin/wiki/postFeed.home) Endpoint, the .home indicates that this Endpoint will respond with the Homefeed. 
