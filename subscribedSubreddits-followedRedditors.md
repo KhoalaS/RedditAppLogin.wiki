@@ -28,7 +28,7 @@
                 },
                 "followedRedditorsInfo": {
                     "edges": [
-                        SUBREDDIT_OBJECT
+                        REDDITOR_OBJECT
                     ],
                     "pageInfo": {
                         "__typename": "PageInfo",
@@ -72,6 +72,32 @@
         }
     }
 
+## REDDITOR_OBJECT
+
+    {
+        "node": {
+            "__typename": "Redditor",
+            "profile": {
+                "__typename": "Profile",
+                "redditorInfo": {
+                    "__typename": "Redditor",
+                    "prefixedName": "u/USERNAME"
+                },
+                "id": "t5_******",
+                "name": "u_USERNAME",
+                "styles": {
+                    "legacyIcon": {
+                        "url": "https://styles.redditmedia.com/t5_******/styles/profileIcon_*************.jpg?width=256&height=256&frame=1&auto=webp&crop=256:256,smart&v=enabled&s=606c34f11f76e085d502239e8b1c7e415fcf0120"
+                    },
+                    "legacyPrimaryColor": null,
+                    "icon": "https://styles.redditmedia.com/t5_******/styles/profileIcon_*************.jpg?width=256&height=256&frame=1&auto=webp&crop=256:256,smart&v=enabled&s=606c34f11f76e085d502239e8b1c7e415fcf0120"
+                },
+                "isSubscribed": true,
+                "isFavorite": false,
+                "isNsfw": false
+            }
+        }
+    }
 
 
 
