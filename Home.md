@@ -1,9 +1,5 @@
 Documentation for the GraphQL API can be found here.
 
-Despite using GraphQl, the API is implemented in a way that overfetches a lot of data. Requests are ID based. The client provides an
-ID and optional Variables in every request. This is kinda counterproductive to the GraphQl philosophy, that the client only requests the 
-data that it needs right now. 
-
 The names on the sidebar have the following schema:
 
 [__ToplevelObject__.]__InterestedObject__ [__InterestedObject__ ...]
